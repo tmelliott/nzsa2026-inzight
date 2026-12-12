@@ -2,6 +2,7 @@
   "name": "nzsa-2026",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@12.17.0",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
