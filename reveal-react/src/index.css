@@ -466,14 +466,51 @@ body,
   background: var(--line);
 }
 
-.demo__url {
-  margin-left: 12px;
+.demo__zoom {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: auto;
+}
+
+.demo__zoom button {
+  min-width: 28px;
+  height: 24px;
+  padding: 0 6px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  font: inherit;
+  color: var(--ink-2);
+  cursor: pointer;
+}
+
+.demo__zoom button:hover:not(:disabled) {
+  background: var(--line);
+}
+
+.demo__zoom button:disabled {
+  color: var(--line);
+  cursor: default;
+}
+
+.demo__zoom-value {
+  min-width: 52px;
+}
+
+.demo__frame {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+  background: #fff;
 }
 
 .demo__iframe {
-  flex: 1;
-  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
   border: 0;
+  transform-origin: 0 0;
   background: #fff;
 }
 
